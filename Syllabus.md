@@ -3,12 +3,12 @@
   <dt>School</dt>          <dd>CSUSB</dd>
   <dt>Quarter</dt>         <dd>Fall 2016</dd>
   <dt>Prerequisites</dt>   <dd>CSE 202 or programming experience</dd>
-  <dt>Class format</dt>    <dd>online</dd>
+  <dt>Class Format</dt>    <dd>online</dd>
   <dt>Textbook</dt>        <dd>Various readings available for free on the Web</dd>
   <dt>Instructor</dt>      <dd>Peter Watson</dd>
   <dt>Email</dt>           <dd>pwatson@csusb.edu</dd>
-  <dt>Office hours</dt>    <dd>Mon/Wed 3:30 - 5:30, JB 340</dd>
-  <dt>Course website</dt>  <dd><a href="https://github.com/pjfwatson/CSUSBWatson/wiki/wiki>Click Here</a><dd>
+  <dt>Office Hours</dt>    <dd>Tues./Thurs. , JB-</dd>
+  <dt>Course Website</dt>  <dd><a href="https://github.com/pjfwatson/CSUSBWatson/wiki/wiki></a><dd>
 </dl>
 
 [Grade Sheet](https://docs.google.com/spreadsheets/d/1TEngjN127ti7bHQlKRtaUfX8pv43-EX6OX7vKHr8mWY/pubhtml?gid=1&single=true)
