@@ -7,7 +7,7 @@
   <dt>Textbook</dt>        <dd>Various readings available for free on the Web</dd>
   <dt>Instructor</dt>      <dd>Peter Watson</dd>
   <dt>Email</dt>           <dd>pwatson@csusb.edu</dd>
-  <dt>Office Hours</dt>    <dd>Tues./Thurs. , JB-</dd>
+  <dt>Office Hours</dt>    <dd>Tues./Thurs. 11:25am-12:25pm , JB-</dd>
   <dt>Course Website</dt>  <dd><a href="https://github.com/pjfwatson/CSUSBWatson/wiki">https://github.com/pjfwatson/CSUSBWatson/wiki</a><dd>
 </dl>
 [Grade Sheet](https://docs.google.com/spreadsheets/d/1TEngjN127ti7bHQlKRtaUfX8pv43-EX6OX7vKHr8mWY/pubhtml?gid=1&single=true)
