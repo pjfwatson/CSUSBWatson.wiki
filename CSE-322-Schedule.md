@@ -1,8 +1,8 @@
 Welcome to the CSUSB CSE-322 Peter Watson wiki!
 # Course Website
 
-__CSE-322 Web Page Programming at CSUSB in Fall 2016__
-
+CSE-322 Web Page Programming at CSUSB in Fall 2016.
+To see the syllabus click the link at the right.
 
 | Deadline |   ID   | Points |         Deliverable        |   Notes   |
 |----------|:------:|-------:|----------------------------|-----------|
