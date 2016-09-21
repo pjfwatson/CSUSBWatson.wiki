@@ -8,7 +8,7 @@
   <dt>Instructor</dt>      <dd>Peter Watson</dd>
   <dt>Email</dt>           <dd>pwatson@csusb.edu</dd>
   <dt>Office hours</dt>    <dd>Mon/Wed 3:30 - 5:30, JB 340</dd>
-  <dt>Course website</dt>  <dd><a href="https://github.com/pjfwatson/CSUSBWatson/wiki/wiki</a><dd>
+  <dt>Course website</dt>  <dd><a href="https://github.com/pjfwatson/CSUSBWatson/wiki/wiki></a><dd>
 </dl>
 
 [Grade Sheet](https://docs.google.com/spreadsheets/d/1TEngjN127ti7bHQlKRtaUfX8pv43-EX6OX7vKHr8mWY/pubhtml?gid=1&single=true)
