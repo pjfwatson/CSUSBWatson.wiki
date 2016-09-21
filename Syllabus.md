@@ -1,21 +1,21 @@
 <dl class="dl-horizontal">
   <dt>Course</dt>          <dd>CSE 322 Web Page Programming</dd>
   <dt>School</dt>          <dd>CSUSB</dd>
-  <dt>Quarter</dt>         <dd>Fall 2015</dd>
+  <dt>Quarter</dt>         <dd>Fall 2016</dd>
   <dt>Prerequisites</dt>   <dd>CSE 202 or programming experience</dd>
   <dt>Class format</dt>    <dd>online</dd>
   <dt>Textbook</dt>        <dd>Various readings available for free on the Web</dd>
-  <dt>Instructor</dt>      <dd>Dr. David Turner</dd>
-  <dt>Email</dt>           <dd>dturner@csusb.edu</dd>
+  <dt>Instructor</dt>      <dd>Peter Watson</dd>
+  <dt>Email</dt>           <dd>pwatson@csusb.edu</dd>
   <dt>Office hours</dt>    <dd>Mon/Wed 3:30 - 5:30, JB 340</dd>
-  <dt>Course website</dt>  <dd><a href="https://github.com/csusbdt/322-2015/wiki">https://github.com/csusbdt/322-2015/wiki</a><dd>
+  <dt>Course website</dt>  <dd><a href="https://github.com/pjfwatson/CSUSBWatson/wiki/wiki</a><dd>
 </dl>
 
 [Grade Sheet](https://docs.google.com/spreadsheets/d/1TEngjN127ti7bHQlKRtaUfX8pv43-EX6OX7vKHr8mWY/pubhtml?gid=1&single=true)
 
 ## Course Format
 
-This course is 100% Web-­based. There are no exams. All reading material is freely available on the Web. Your grade is based on the timely completion of a sequence of assignments, which is maintained on [the course website](http://github.com/csusbdt/322-2015/wiki).
+This course is 100% Web-­based. There are no exams. All reading material is freely available on the Web. Your grade is based on the timely completion of a sequence of assignments, which is maintained on [the course website](https://github.com/pjfwatson/CSUSBWatson/wiki).
 
 At the end of each assignment, you will send me an email with information described in the assignment instructions.  I will evaluate your work by looking at your source code in addition to accessing your deployed application code from a browser.
 
