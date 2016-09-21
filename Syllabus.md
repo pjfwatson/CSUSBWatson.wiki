@@ -8,9 +8,8 @@
   <dt>Instructor</dt>      <dd>Peter Watson</dd>
   <dt>Email</dt>           <dd>pwatson@csusb.edu</dd>
   <dt>Office Hours</dt>    <dd>Tues./Thurs. , JB-</dd>
-  <dt>Course Website</dt>  <dd><a href="https://github.com/pjfwatson/CSUSBWatson/wiki/wiki></a><dd>
+  <dt>Course Website</dt>  <dd><a href="https://github.com/csusbdt/322-2015/wiki">https://github.com/csusbdt/322-2015/wiki</a><dd>
 </dl>
-
 [Grade Sheet](https://docs.google.com/spreadsheets/d/1TEngjN127ti7bHQlKRtaUfX8pv43-EX6OX7vKHr8mWY/pubhtml?gid=1&single=true)
 
 ## Course Format
