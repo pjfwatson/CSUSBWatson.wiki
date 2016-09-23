@@ -10,7 +10,7 @@ Once you have finished, make your Code School profile page public so I can verif
 
 If I can not view your report card, you will not receive credit for this part of the assignment so make sure that you make it public.  To check that your report card is public, log out of code school and see if you can view your report card by following the link that you plan to send me.
 
-Here is [my report card](http://www.codeschool.com/users/csusbdt) for example.
+Here is [a report card](http://www.codeschool.com/users/csusbdt) as an example.
 
 Select another desktop browser, such as Firefox, Safari or Internet Explorer and learn how to use their Web developer tools.
 
