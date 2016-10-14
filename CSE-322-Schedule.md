@@ -11,7 +11,7 @@ Welcome to the CSUSB CSE-322 Peter Watson wiki!
 | Oct 16   | c9     |  20    | [[Cloud9]]                 |           |
 | Oct 21   | html   | 100    | [[HTML Intermediate]]      |           |
 | Oct 26   | css    | 100    | [[CSS Intermediate]]       |           |
-| Nov 1    | less   | 100    | [[Less]]                   |           |
+| Nov 1    | Sass   | 100    | [[Sass]]                   |           |
 | Nov 6    | bs     | 100    | [[Bootstrap]]              |           |
 | Nov 11   | js     | 100    | [[Javascript Course]]      |           |
 | Nov 16   | ajax1  | 100    | [[Ajax]]                   |           |
