@@ -23,9 +23,9 @@ Create some data in the JSON format. Place the following in a file named ajax-da
 
 ***
 
-{
-    "msg": "Hello."
-}
+    {
+        "msg": "Hello."
+    }
 
 ***
 
