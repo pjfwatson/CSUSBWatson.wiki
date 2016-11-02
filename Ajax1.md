@@ -33,42 +33,42 @@ Create a file named ajax.js with the following implementation of a function name
 
 ***
 
-// ajax.js
-//
-// The following ajax function assumes that all data sent and received is in
-// the form of a json encoded object sent using an http POST message.
-function ajax(url, reqObj, handler) {
-    var req = new XMLHttpRequest();
-    if (!req) {
-        alert('Browser not supported.');
-        return;
-    }
-    req.onreadystatechange = function() {
-        var resp;
-        if (this.readyState === XMLHttpRequest.DONE) {
-            if (this.status === 200) {
-                if (this.responseText.trim().length === 0) {
-                    handler({});
-                    return;
-                }
-                try {
-                    resp = JSON.parse(this.responseText);
-                } catch(e) {
-                    handler({ 
-                        result: 'error', 
-                        msg: 'JSON.parse exception.\n' + this.responseText
-                    });
-                }
-                handler(resp);
-            } else {
-                handler({ result: 'error', msg: 'Ajax error, status: ' + this.status});
-            }
+    // ajax.js
+    //
+    // The following ajax function assumes that all data sent and received is in
+    // the form of a json encoded object sent using an http POST message.
+    function ajax(url, reqObj, handler) {
+        var req = new XMLHttpRequest();
+        if (!req) {
+            alert('Browser not supported.');
+            return;
         }
-    };
-    req.open('POST', url);
-    req.setRequestHeader("Content-type", "application/json");
-    req.send(JSON.stringify(reqObj));
-}
+        req.onreadystatechange = function() {
+            var resp;
+            if (this.readyState === XMLHttpRequest.DONE) {
+                if (this.status === 200) {
+                    if (this.responseText.trim().length === 0) {
+                        handler({});
+                        return;
+                    }
+                    try {
+                        resp = JSON.parse(this.responseText);
+                    } catch(e) {
+                        handler({ 
+                            result: 'error', 
+                            msg: 'JSON.parse exception.\n' + this.responseText
+                        });
+                     }
+                    handler(resp);
+                } else {
+                    handler({ result: 'error', msg: 'Ajax error, status: ' + this.status});
+                }
+            }
+        };
+        req.open('POST', url);
+        req.setRequestHeader("Content-type", "application/json");
+        req.send(JSON.stringify(reqObj));
+    }
 
 ***
 
@@ -76,17 +76,17 @@ With the ajax function defined above, you can do something like the following to
 
 ***
 
-<div id="container" />
+    <div id="container" />
 
-<script src="ajax.js"></script>
+    <script src="ajax.js"></script>
 
-<script>
-/* global ajax */
-var container = document.getElementById('container');
-ajax('ajax-data.json', null, function(resp) {
-    container.appendChild(document.createTextNode(resp.msg));
-});
-</script>
+    <script>
+    /* global ajax */
+    var container = document.getElementById('container');
+    ajax('ajax-data.json', null, function(resp) {
+        container.appendChild(document.createTextNode(resp.msg));
+    });
+    </script>
 
 ***
 
@@ -98,13 +98,13 @@ Create msg.php with the following contents.
 
 ***
 
-<?php 
-$request = json_decode(file_get_contents("php://input"), true);
-$array = [
-    "msg" => "Hello, " . $request.name . "."
-];
-echo json_encode($array); 
-?>
+    <?php 
+    $request = json_decode(file_get_contents("php://input"), true);
+    $array = [
+        "msg" => "Hello, " . $request.name . "."
+    ];
+    echo json_encode($array); 
+    ?>
 
 ***
 
