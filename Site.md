@@ -19,9 +19,6 @@ The site should ...
 
 If you use text or images from other sites, then you need to state this and provide a link to the source.
 
-Example of a student site that uses the League of Legends API:
-
-    Mark Martinez: Site that uses the League of Legends API
 
 ## Submission
 
