@@ -10,10 +10,10 @@ I reorganized this assignment so the videos do not correspond exactly to these i
 
 In the following 4 videos, I walk through the examples given below, which explain Ajax and a little bit of PHP. I talk about using the GitHub Markdown API; however, I have decided to omit this from the assignment. You can simply follow the text instructions of this assignment; the videos are optional.
 
-    Video 1
-    Video 2
-    Video 3
-    Video 4
+  *   [Video 1](https://www.youtube.com/watch?v=_YiBH2knJpE&feature=youtu.be)
+  *   [Video 2](https://www.youtube.com/watch?v=cKmV4i5kQVg&feature=youtu.be)
+  *   [Video 3](https://www.youtube.com/watch?v=_5uly1YlW-Y&feature=youtu.be)
+  *   [Video 4](https://www.youtube.com/watch?v=4pTLHCDWVbo&feature=youtu.be)
 
 ## Instructions
 
