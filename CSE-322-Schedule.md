@@ -14,7 +14,7 @@ Welcome to the CSUSB CSE-322 Peter Watson wiki!
 | Nov 1    | Sass   | 100    | [[Sass]]                   |           |
 | Nov 6    | js1    | 100    | [[Javascript 1]]           |           |
 | Nov 11   | js2    | 100    | [[Javascript 2]]           |           |
-| Nov 16   | ajax   | 120    | [[Ajax1]                   |           |
+| Nov 16   | ajax   | 120    | [[Ajax1]]                   |           |
 | Nov 21   | ajax2  |     | [[Ajax2]]                  |           |
 | Dec 6    | site   | 100    | [[Site]]                   |           |
 
