@@ -12,9 +12,9 @@ Welcome to the CSUSB CSE-322 Peter Watson wiki!
 | Oct 21   | html   | 100    | [[HTML Intermediate]]      |           |
 | Oct 26   | css    | 100    | [[CSS Intermediate]]       |           |
 | Nov 1    | Sass   | 100    | [[Sass]]                   |           |
-| Nov 6    | js1    | 100    | [[Javascript 1]]           |           |
-| Nov 11   | js2    | 100    | [[Javascript 2]]           |           |
-| Nov 16   | ajax   | 120    | [[Ajax1]]                   |           |
-| Nov 21   | ajax2  |     | [[Ajax2]]                  |           |
-| Dec 6    | site   | 100    | [[Site]]                   |           |
+| Nov 8    | js1    | 100    | [[Javascript 1]]           |           |
+| Nov 12   | js2    | 100    | [[Javascript 2]]           |           |
+| Nov 19   | ajax   | 120    | [[Ajax1]]                  |           |
+| Nov 26   | ajax2  | 120    | [[GitHub]]                 |           |
+| Dec 5    | site   | 100    | [[Site]]                   |           |
 
