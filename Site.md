@@ -1,30 +1,34 @@
-Build a public website through some web hosting service. The site should have multiple pages and use the CSS media query mechanism to make the site work differently on phones versus laptop/desktop computers.  The site should be complete; there should be no unfinished areas under construction.
 
-If you use text from other sites, then you need to state this and provide a link to the source of the text.
+Site
+David Turner edited this page on Jun 22 · 7 revisions
+Pages 13
 
-It is possible to get free web hosting service.  For example, GitHub provides a free means to publish Web pages through a service called _GitHub Pages_.
+    Home
+    Syllabus 2016 Fall
 
-Student sites:
+Clone this wiki locally
+Preparation
 
-* [Kristian Howard: Portfolio site](http://kristianhoward.github.io/)
-* [Gilbert Dyke: Linux](http://gibbdyck.github.io/) SHOWS HOW TO CITE SOURCES
-* [Tan Do: Quadcopters](http://quadcopter101.neocities.org/)
-* [Carlos Gomez: Nirvana Fan Made Website](http://gomezcb.github.io/)
-* [Mark Martinez: Site that uses the League of Legends API](http://www.myfantasylcspoints.xyz/)
-* [Steven Tang: the TV show "How I Met Your Mother!"](http://csusbst.github.io/)
-* [Ivonne Ramirez: Butterflies](http://ivonne4035.github.io/index.html)
-* [Mohammed Alassaf: Real Madrid Soccer Club](http://mohammedassaf.github.io/index.html)
-* [David Perez: World of Football](http://004505383.github.io/index.html)
-* [Fahad Alsadda: Saudi Arabia](http://saddafm.github.io/index.html)
-* [Mohammed Almarshud: Ford cars](https://qeeft.github.io/sample-ford-site/index.html)
-* [Miguel Saldivar: Fan site for the Strokes](http://miguelsaldivar.github.io/)
-* [Adam Salcido: Max Meter and Fighting games](http://asalcido07.github.io/index.html)
-* [Thomas Clyde: Self Portrait](http://thomasclyde.github.io/index.html)
-* [Zijun Zhao: The Big Bang TV Show](http://gre986.github.io/)
-* [Robert Mettetal: The Cassini-Huygens Spacecraft](http://rmmcse322.tk/part1.html)
-* [Michael Duarte: resume site](http://mduarte14.github.io/WP-Site/)
-* [Melanie Slater: sport fishing business site](http://gamefishersportfishing.neocities.org/index.html)
-* [Seth Lemanek: Company of Heroes fan site](http://bioshock667.github.io/index.html)
-* [Ahmed Abdellatif: Egypt](http://ahmed0315.github.io/visit-egypt/index.html)
-* [Mohammed Alotaibi: Apple](http://mohammedmg.github.io/index.html)
-* [Eric Tomasso: GitHUB API Stuff](http://etroimcasso.ddns.net/cse322/bootstrap/index.html)
+Read about normalize.css.
+
+Decide on a Web hosting service that you can use to publish a website. It is possible to get free web hosting service. For example, GitHub provides a means to publish Web pages through a service called GitHub Pages.
+Instructions
+
+Build a public website through some web hosting service.
+
+The site should ...
+
+    use normalize.css.
+    use Ajax to make use of some third party service such as Facebook, Google, Twitter etc.
+    be responsive to device size, displaying differently between laptops and phones.
+    be complete -- there should be no unfinished areas under construction.
+
+If you use text or images from other sites, then you need to state this and provide a link to the source.
+
+Example of a student site that uses the League of Legends API:
+
+    Mark Martinez: Site that uses the League of Legends API
+
+Submission
+
+Send the instructor an email with a link to your site. Include your name in the email and the text Site Assignment in the subject line your email.
