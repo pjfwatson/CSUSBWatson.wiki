@@ -1,12 +1,7 @@
 
 # Ajax
 
-## TO DO
-
-    Add http message header Content-type: application/json from the server side.
-    Redo videos.
-
-Background
+## Background
 
 Read about the JSON data representation format.
 Video
@@ -26,11 +21,17 @@ In your cse322 workspace, create a folder named ajax. Place all the work you do 
 
 Create some data in the JSON format. Place the following in a file named ajax-data.json. Later on, we will retrieve this data and add it to a Web page using Javascript.
 
+***
+
 {
     "msg": "Hello."
 }
 
+***
+
 Create a file named ajax.js with the following implementation of a function named ajax. This file defines a function named ajax, which we can reuse within a Web application.
+
+***
 
 // ajax.js
 //
@@ -69,7 +70,11 @@ function ajax(url, reqObj, handler) {
     req.send(JSON.stringify(reqObj));
 }
 
+***
+
 With the ajax function defined above, you can do something like the following to retrieve JSON data and insert it into the Web page. To verify this, create a file named index.html with the following contents.
+
+***
 
 <div id="container" />
 
@@ -83,11 +88,15 @@ ajax('ajax-data.json', null, function(resp) {
 });
 </script>
 
+***
+
 Start the Apache Web server and test that the Web page displays "Hello." Change the message data to say goodbye and then reload the Web page to see the effect: the Web page should now say "Goodbye."
 
 The next step is understand how to process data on the server side. For this purpose, we will create a PHP script.
 
 Create msg.php with the following contents.
+
+***
 
 <?php 
 $request = json_decode(file_get_contents("php://input"), true);
@@ -96,6 +105,8 @@ $array = [
 ];
 echo json_encode($array); 
 ?>
+
+***
 
 The expression file_get_contents("php://input") simply retrieves as a string the body of the http request message sent by Javascript running inside the browser. We pass this string into the json_decode function to convert the string into a PHP associative array, which we name $request. We then create a new associative array named array with a single entry with key msg. The last line of the script converts the array into a json string with a call to json_encode and then writes this string into the output stream with the echo command. As a result, if you send { "name": "Bob" } to msg.php, it will return { "msg": "Hello, Bob." }
 
