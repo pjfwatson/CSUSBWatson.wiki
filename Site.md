@@ -12,10 +12,10 @@ Instructions
 
 The site should ...
 
-    use normalize.css.
-    use Ajax to make use of some third party service such as Facebook, Google, Twitter etc.
-    be responsive to device size, displaying differently between laptops and phones.
-    be complete -- there should be no unfinished areas under construction.
+  * use normalize.css.
+  * use Ajax to make use of some third party service such as Facebook, Google, Twitter etc.
+  * be responsive to device size, displaying differently between laptops and phones.
+  * be complete -- there should be no unfinished areas under construction.
 
 If you use text or images from other sites, then you need to state this and provide a link to the source.
 
