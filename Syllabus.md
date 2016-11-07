@@ -10,7 +10,7 @@
   <dt>Office Hours</dt>    <dd>Tues./Thurs. 11:25am-12:25pm , JB-542</dd>
   <dt>Course Website</dt>  <dd><a href="https://github.com/pjfwatson/CSUSBWatson/wiki">https://github.com/pjfwatson/CSUSBWatson/wiki</a><dd>
 </dl>
-[Grade Sheet](https://docs.google.com/spreadsheets/d/1TEngjN127ti7bHQlKRtaUfX8pv43-EX6OX7vKHr8mWY/pubhtml?gid=1&single=true)
+[Grade Sheet](https://docs.google.com/document/d/1zXYuLt64ykVmu4OLrcfqOsl88mtPGIparezCfx5ljJM/pub)
 
 ## Course Format
 
